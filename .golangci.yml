@@ -62,6 +62,7 @@ linters:
             - github.com/kelseyhightower
             - github.com/Juniper/go-netconf
             - github.com/openshift
+            - github.com/containernetworking/cni/pkg/utils
             - github.com/nmstate/kubernetes-nmstate
             - github.com/hashicorp/go-version
             - github.com/Masterminds/semver/v3
